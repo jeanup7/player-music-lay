@@ -1,0 +1,224 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Circular Sp Title', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background: #191414; 
+  color: #FFFFFF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.player-wrapper {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  
+  background-image: url('../assets/opção2.png'); 
+  
+  background-size: cover; 
+  background-position: center; 
+  image-rendering: pixelated; 
+}
+
+.player-container {
+  position: relative;
+  width: 90%;
+  max-width: 400px; 
+  height: 90vh;
+  background: rgba(0, 0, 0, 0.8);
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  overflow: hidden;
+  z-index: 10;
+}
+
+.album-art-section {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.section-title {
+  color: #A7A7A7;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.album-art {
+  width: 100%;
+  max-width: 250px;
+  height: 250px;
+  border-radius: 8px;
+  object-fit: cover;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.5);
+  margin: 0 auto;
+  background-color: #282828; 
+}
+
+.song-info {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.song-title {
+  font-size: 22px;
+  font-weight: 900;
+  color: #FFFFFF;
+  margin-bottom: 4px;
+}
+
+.artist-name {
+  font-size: 14px;
+  font-weight: 400;
+  color: #A7A7A7;
+}
+
+.controls-area {
+  margin-bottom: 15px;
+}
+
+.control-icons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-bottom: 15px;
+}
+
+.control-btn {
+  background: none;
+  border: none;
+  color: #FFFFFF;
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.control-btn:hover {
+  transform: scale(1.1);
+}
+
+.play-pause-btn {
+  font-size: 35px;
+  width: 60px;
+  height: 60px;
+  background: #FFFFFF;
+  color: #000000;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.progress-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #A7A7A7;
+  font-size: 10px;
+}
+
+.progress-bar {
+  flex-grow: 1;
+  height: 4px;
+  background: #535353;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+.progress-bar::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 10px;
+  height: 10px;
+  background: #FFFFFF;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.volume-btn {
+  background: none;
+  border: none;
+  color: #A7A7A7;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.lyrics-panel {
+  flex-grow: 1;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px); 
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.lyrics-list {
+  flex-grow: 1;
+  overflow-y: auto;
+  scroll-behavior: smooth; 
+  padding-right: 10px; 
+}
+
+.lyrics-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.lyrics-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+}
+
+.lyrics-list p {
+  font-size: 16px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.25); 
+  margin-bottom: 20px;
+  transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  line-height: 1.4;
+  cursor: pointer;
+  transform: scale(0.95);
+  transform-origin: left center;
+}
+
+
+.lyrics-list p.active {
+  color: #FF69B4; 
+  font-weight: 900; 
+  font-size: 18px; 
+  text-shadow: 0 0 15px rgba(255, 105, 180, 0.7); 
+  transform: scale(1.05); 
+}
+
+
+.lyrics-footer {
+  text-align: center;
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 11px; 
+  font-style: italic; 
+  margin-top: 15px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1); 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
